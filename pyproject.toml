@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sha-256"
+version = "1.0.0"
+description = "A lightweight SHA-256 hashing and verification library"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+    {name = "Mert"}
+]
+keywords = ["sha256", "sha-256", "hashing", "cryptography"]
+
+[project.scripts]
+sha256 = "sha256.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sha256*"]
