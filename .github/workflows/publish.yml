@@ -1,4 +1,3 @@
-
 name: Publish sha-256 to PyPI
 
 on:
